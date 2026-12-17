@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arsha Johnson | Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">🛡️ ARSHA<span>.SEC</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="container">
+      <div class="status-pill">● Available for Cybersecurity & VAPT Roles</div>
+      <h1>Arsha Johnson</h1>
+      <p class="hero-role">Cybersecurity Aspirant &bull; VAPT &bull; AI Security &bull; SOC & Threat Detection</p>
+      <p class="hero-desc">
+        BSc Data Science & Cybersecurity graduate focused on vulnerability assessment, web & API penetration testing,
+        Active Directory security, and Python-based defensive tooling.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Security Projects</a>
+        <a href="https://github.com/arshajohnsonofficial-commits" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile</a>
+        <a href="mailto:arshajohnsonofficial@gmail.com" class="btn btn-outline">Email Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="card about-card">
+          <p>
+            I am a cybersecurity graduate with a strong interest in understanding how systems work, where they fail,
+            and how they can be hardened. With hands-on exposure to <strong>VAPT</strong>, web and API penetration testing,
+            Active Directory exploitation, and SIEM log analysis using tools like <strong>Burp Suite Pro</strong>,
+            <strong>Nmap</strong>, <strong>Kali Linux</strong>, <strong>Wazuh</strong>, and <strong>Splunk</strong>,
+            I enjoy combining attacker-mindset testing with practical Python security automation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>⚔️ Offensive Security & Pentesting</h3>
+            <p>Black-Box & White-Box Testing, Web App & API Pentesting (OWASP Top 10), Android Pentesting (APK Reverse Engineering, Static/Dynamic Analysis), Network Exploitation, Privilege Escalation.</p>
+          </div>
+          <div class="card">
+            <h3>🏢 Active Directory Exploitation</h3>
+            <p>Kerberoasting, AS-REP Roasting, BloodHound / SharpHound, Mimikatz, Domain Enumeration, Pass-the-Hash, Pass-the-Ticket.</p>
+          </div>
+          <div class="card">
+            <h3>🤖 AI Security & Offensive Integration</h3>
+            <p>OWASP Top 10 for LLMs (Prompt Injection, Insecure Output Handling), Model Context Protocol (MCP) Tool Integration, LLM Agent Pentesting Pipelines, AI-Assisted Reconnaissance.</p>
+          </div>
+          <div class="card">
+            <h3>🧰 Security Tools</h3>
+            <p>Burp Suite Pro, Metasploit, Nmap, Gobuster, SQLmap, Impacket Suite, Jadx, Frida, Kerbrute, Hydra, Hashcat, Wireshark.</p>
+          </div>
+          <div class="card">
+            <h3>📡 SOC & Threat Detection</h3>
+            <p>Wazuh, Splunk, SIEM Log Analysis, IOC Hunting, Windows & Linux Event Log Analysis.</p>
+          </div>
+          <div class="card">
+            <h3>💻 Systems & Platforms</h3>
+            <p>Linux (Kali, Ubuntu), Windows, Docker, Python Security Tooling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid-2">
+          <article class="card project-card">
+            <div class="project-tag">Python &bull; Streamlit &bull; AppSec</div>
+            <h3>Fake Login Page Detection System</h3>
+            <p>
+              A web-based cybersecurity tool that analyzes suspicious URLs, detects brand impersonation and lookalike
+              domains, inspects SSL/TLS certificates, safely parses static HTML login forms for external credential
+              submission, integrates VirusTotal API v3, and generates PDF security reports with SQLite history.
+            </p>
+            <ul class="highlights">
+              <li>SSRF protection blocking localhost, private/link-local IPs, and DNS rebinding</li>
+              <li>Transparent 0–100 rule-based risk scoring engine & 18 passing pytest unit tests</li>
+            </ul>
+            <a href="https://github.com/arshajohnsonofficial-commits/Fake-Login-Detector" target="_blank" rel="noopener noreferrer" class="project-link">
+              View Repository on GitHub &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-tag">VAPT &bull; Web Security &bull; Burp Suite</div>
+            <h3>E-Commerce Web Application Security Assessment</h3>
+            <p>
+              Manual penetration testing engagement on an institute-provided e-commerce web application using
+              Burp Suite, Nmap, and Nikto to uncover critical web vulnerabilities.
+            </p>
+            <ul class="highlights">
+              <li>Identified NoSQL Injection, XSS, IDOR, User Enumeration, and Path Traversal</li>
+              <li>Authored a comprehensive VAPT report with risk impact and remediation steps</li>
+            </ul>
+            <span class="project-note">Manual Security Assessment &amp; VAPT Report</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <div class="grid-2">
+          <div class="card">
+            <span class="timeline-date">Jan 2024 – Apr 2024</span>
+            <h3>VAPT Intern — Klickevents Infosolutions Pvt. Ltd.</h3>
+            <ul class="highlights">
+              <li>Performed network, web, SQL, and API penetration testing on Linux and Windows servers.</li>
+              <li>Executed patch management on servers and application packages.</li>
+              <li>Conducted event log analysis for security threats and authored vulnerability reports.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="timeline-date">2024</span>
+            <h3>BSc in Data Science and Cybersecurity</h3>
+            <p class="muted">Garden City University, Bangalore, India</p>
+            <p>Focused on cybersecurity fundamentals, data analysis, network defense, and secure systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title">Certifications &amp; Events</h2>
+        <div class="card">
+          <ul class="cert-list">
+            <li><strong>OCSP Course</strong> — Offenso Hackers Academy, Kochi <em>(Dec 2026 – Present)</em></li>
+            <li><strong>Introduction to Cybersecurity Essentials</strong> — Coursera | Issued by IBM</li>
+            <li><strong>Introduction to Cybersecurity Tools and Cyber Attacks</strong> — Coursera | Issued by IBM</li>
+            <li><strong>ARISE In-House CTF Participant</strong> — Offenso Hackers Academy, Kochi</li>
+            <li><strong>BREAKING BOARD Hardware Vulnerability Hunt Participant</strong> — Offenso Hackers Academy, Kochi</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="card contact-card">
+          <p>📍 Kochi, India &nbsp;|&nbsp; 📧 <a href="mailto:arshajohnsonofficial@gmail.com">arshajohnsonofficial@gmail.com</a></p>
+          <p>🔗 GitHub: <a href="https://github.com/arshajohnsonofficial-commits" target="_blank" rel="noopener noreferrer">github.com/arshajohnsonofficial-commits</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Arsha Johnson &mdash; Cybersecurity Portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>
